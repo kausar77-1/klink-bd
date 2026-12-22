@@ -1,0 +1,14 @@
+{
+  "versionCode": 4,
+  "versionName": "3.0",
+  "force": true,
+  "windowsUrl": "https://github.com/kausar77-1/klink-bd/releases/download/desktop-v3.0/KLink-BD-Setup.exe",
+  "windowsPortableUrl": "https://github.com/kausar77-1/klink-bd/releases/download/desktop-v3.0/KLink-BD-Windows.exe",
+  "macUrl": "https://github.com/kausar77-1/klink-bd/releases/download/desktop-v3.0/KLink-BD-Mac-AppleSilicon.zip",
+  "macIntelUrl": "https://github.com/kausar77-1/klink-bd/releases/download/desktop-v3.0/KLink-BD-Mac-Intel.zip",
+  "downloadUrl": "https://github.com/kausar77-1/klink-bd/releases/download/desktop-v3.0/KLink-BD-Setup.exe",
+  "sha256Windows": "72e4d9056628f959ab63bece7795cf8691455df77eb9d7417e77b2d60f549b72",
+  "sha256WindowsPortable": "793001f2cb803bc4a193a0f8c86e14147abf3618a819b122cf49fa908c47ceca",
+  "sha256Mac": "8e0fe4327facea18eefcdd687011a09453de47933a7bf048ea6853f577b4a9c5",
+  "sha256MacIntel": "9ac908b4829f42709afe3003f2f0ce5a3a935dc9562a97f4e565d4b259c3230f"
+}

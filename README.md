@@ -8,7 +8,7 @@ Share photos, videos, documents and text between phone, laptop and iPhone on the
 
 **[সর্বশেষ সংস্করণ ডাউনলোড করো / Download latest](https://github.com/kausar77-1/klink-bd/releases/latest/download/KLink-BD.apk)**
 
-Android 5.0+ • মাত্র ~120 KB
+Android 5.0+ • মাত্র ~130 KB • v7.0
 
 ## ✨ যা যা আছে
 
@@ -18,6 +18,8 @@ Android 5.0+ • মাত্র ~120 KB
 - 💬 টেক্সট শেয়ার — কপি করলেই মুছে যায়
 - 🗑️ কোনো ইতিহাস নেই — একবার নামলেই শেয়ার মুছে যায়
 - 📶 ইন্টারনেট/MB লাগবে না, শুধু একই Wi-Fi বা হটস্পট
+- 🌐 বাংলা / English — About থেকে ভাষা বেছে নিন
+- 🖥️ ফুল স্ক্রিন ডিজাইন, PIN লুকানো থাকে
 
 ## 📣 Telegram
 
